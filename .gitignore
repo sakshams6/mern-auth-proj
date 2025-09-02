@@ -1,0 +1,11 @@
+
+**/node_modules
+
+backend/serviceAccountKey.json
+
+
+backend/.env
+frontend/.env.local
+
+
+frontend/dist
